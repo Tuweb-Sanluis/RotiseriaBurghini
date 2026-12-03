@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotisería Burghini | Comida casera en Tilisarao</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#17110E;--surface:#241A15;--ink:#F6EDE4;--muted:#BFAE9F;--ember:#E8531F;--gold:#F2B33D;--line:#3A2B22}
+@media (prefers-color-scheme:light){:root{--bg:#FBF4EC;--surface:#FFFFFF;--ink:#2A1A12;--muted:#6E5B4D;--line:#EBDCCB}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase;margin:0;line-height:1.05}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.hero{padding:80px 0 56px;border-bottom:6px solid var(--ember);background:radial-gradient(circle at 85% 20%,rgba(232,83,31,.35),transparent 55%)}
+.hero .wrap{position:relative;z-index:1}
+.escena{display:block;width:min(100%,520px);height:auto;margin:40px 0 0}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cline x1='10' y1='50' x2='90' y2='50' stroke='%23BFAE9F' stroke-width='3'/%3E%3Cg transform='translate(50 50)'%3E%3Cellipse rx='22' ry='15' fill='%23C9772E'/%3E%3Ccircle cx='-19' cy='12' r='5' fill='%23C9772E'/%3E%3Ccircle cx='19' cy='12' r='5' fill='%23C9772E'/%3E%3C/g%3E%3Cline x1='110' y1='150' x2='190' y2='150' stroke='%23BFAE9F' stroke-width='3'/%3E%3Cg transform='translate(150 150)'%3E%3Cellipse rx='22' ry='15' fill='%23C9772E'/%3E%3Ccircle cx='-19' cy='12' r='5' fill='%23C9772E'/%3E%3Ccircle cx='19' cy='12' r='5' fill='%23C9772E'/%3E%3C/g%3E%3Cpath d='M150 80C142 68 148 58 150 46C155 58 160 68 150 80Z' fill='%23E8531F'/%3E%3Cpath d='M50 180C42 168 48 158 50 146C55 158 60 168 50 180Z' fill='%23E8531F'/%3E%3C/svg%3E") repeat}
+/* Para usar una foto real: subí fondo.jpg al repositorio y descomentá la línea de abajo
+.hero{background-image:linear-gradient(rgba(23,17,14,.78),rgba(23,17,14,.78)),url('fondo.jpg');background-size:cover;background-position:center} */
+.tag{display:inline-block;color:var(--gold);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin-bottom:14px}
+.hero h1{font-size:clamp(3rem,13vw,7rem)}
+.hero h1 span{color:var(--ember)}
+.hero p{max-width:32ch;font-size:1.2rem;color:var(--muted);margin:18px 0 28px}
+.btn{display:inline-block;background:var(--ember);color:#fff;font-weight:600;padding:14px 26px;border-radius:8px;text-decoration:none}
+.btn.alt{background:transparent;border:2px solid var(--gold);color:var(--gold);margin-left:8px}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+section{padding:60px 0}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--ember);border-radius:10px;padding:22px}
+.card h3{font-size:1.4rem;color:var(--gold);margin-bottom:10px}
+.card ul{margin:0;padding-left:18px;color:var(--muted)}
+.steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{counter-increment:s;padding-left:58px;position:relative}
+.step:before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--gold);color:#2A1A12;font:400 1.5rem/44px Anton,sans-serif;text-align:center}
+.step b{display:block;font-size:1.1rem}
+.step span{color:var(--muted)}
+.contact{background:var(--ember);color:#fff;border-radius:14px;padding:40px 28px}
+.contact h2{color:#fff}
+.contact p{margin:6px 0}
+.contact .btn{background:#17110E;margin-top:18px}
+.contact .btn.alt{background:transparent;border:2px solid #fff;color:#fff;margin-left:0;margin-right:8px}
+.note{font-size:.9rem;color:var(--muted);text-align:center;padding:24px 20px}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<span class="tag">Tilisarao · San Luis</span>
+<h1>Rotisería<br><span>Burghini</span></h1>
+<p>Comida casera, calentita y lista para llevar a tu mesa.</p>
+<a class="btn" href="tel:+542656420800">Llamar y pedir</a>
+<a class="btn alt" href="#menu">Ver el menú</a>
+<svg class="escena" viewBox="0 0 520 290" role="img" aria-label="Ilustración de pollos al spiedo sobre las brasas">
+<defs>
+<radialGradient id="glow" cx=".5" cy=".6" r=".5"><stop offset="0" stop-color="#E8531F" stop-opacity=".55"/><stop offset="1" stop-color="#E8531F" stop-opacity="0"/></radialGradient>
+<linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A100B"/><stop offset=".65" stop-color="#4A2411"/><stop offset="1" stop-color="#C2410C"/></linearGradient>
+<linearGradient id="ck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDB45A"/><stop offset="1" stop-color="#9C5019"/></linearGradient>
+<g id="p"><ellipse rx="42" ry="29" fill="url(#ck)"/><ellipse cx="-10" cy="-10" rx="24" ry="9" fill="#fff" opacity=".22"/><ellipse cx="-30" cy="22" rx="11" ry="7" fill="#B8651F" transform="rotate(-25 -30 22)"/><ellipse cx="30" cy="22" rx="11" ry="7" fill="#B8651F" transform="rotate(25 30 22)"/><circle cx="8" cy="6" r="2.5" fill="#7A3A10"/><circle cx="-14" cy="9" r="2.5" fill="#7A3A10"/><circle cx="20" cy="-3" r="2.5" fill="#7A3A10"/></g>
+<path id="f" d="M0 0C-12-16-4-32 0-48C7-32 14-18 0 0Z"/>
+</defs>
+<circle cx="260" cy="150" r="230" fill="url(#glow)"/>
+<rect x="40" y="26" width="440" height="236" rx="18" fill="#2B1E17" stroke="#5A4234" stroke-width="6"/>
+<text x="260" y="46" text-anchor="middle" fill="#F2B33D" font-family="Anton,Impact,sans-serif" font-size="15" letter-spacing="3">POLLO AL SPIEDO</text>
+<rect x="62" y="58" width="396" height="184" rx="10" fill="url(#in)"/>
+<line x1="62" y1="125" x2="458" y2="125" stroke="#CFC1B3" stroke-width="4"/>
+<use href="#p" x="132" y="125"/><use href="#p" x="260" y="125"/><use href="#p" x="388" y="125"/>
+<g fill="#E8531F"><use href="#f" x="84" y="242"/><use href="#f" x="150" y="242"/><use href="#f" x="216" y="242"/><use href="#f" x="282" y="242"/><use href="#f" x="348" y="242"/><use href="#f" x="414" y="242"/></g>
+<g fill="#F2B33D"><use href="#f" x="117" y="242" transform="translate(117 242) scale(.7) translate(-117 -242)"/><use href="#f" x="183" y="242" transform="translate(183 242) scale(.7) translate(-183 -242)"/><use href="#f" x="249" y="242" transform="translate(249 242) scale(.7) translate(-249 -242)"/><use href="#f" x="315" y="242" transform="translate(315 242) scale(.7) translate(-315 -242)"/><use href="#f" x="381" y="242" transform="translate(381 242) scale(.7) translate(-381 -242)"/></g>
+<rect x="62" y="58" width="396" height="184" rx="10" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+<path d="M80 70L140 70L100 230L80 230Z" fill="#fff" opacity=".06"/>
+<rect x="28" y="262" width="464" height="14" rx="7" fill="#5A4234"/>
+</svg>
+</div></header>
+
+<main>
+<section id="menu"><div class="wrap">
+<h2>Nuestro menú</h2>
+<p class="sub">Ejemplos de lo que podés encontrar. Consultá el menú del día y los precios por teléfono.</p>
+<div class="grid">
+<div class="card"><h3>Del asador</h3><ul><li>Pollo al spiedo</li><li>Costillar y chorizo</li><li>Papas y guarniciones</li></ul></div>
+<div class="card"><h3>Minutas</h3><ul><li>Milanesas</li><li>Sándwiches</li><li>Pizzas y empanadas</li></ul></div>
+<div class="card"><h3>Comida del día</h3><ul><li>Platos caseros</li><li>Pastas y tartas</li><li>Postres</li></ul></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Pedir es fácil</h2>
+<p class="sub">Sin vueltas, en tres pasos.</p>
+<div class="steps">
+<div class="step"><b>Llamá o escribinos</b><span>Elegí lo que quieras del menú del día.</span></div>
+<div class="step"><b>Decinos a qué hora</b><span>Te lo dejamos listo y calentito.</span></div>
+<div class="step"><b>Pasá a buscarlo</b><span>Y disfrutá en casa.</span></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="contact">
+<h2>Hacé tu pedido</h2>
+<p>Teléfono: <a href="tel:+542656420800">02656 42-0800</a></p>
+<p>Tilisarao, San Luis, Argentina</p>
+<a class="btn" href="tel:+542656420800">Llamar ahora</a>
+<a class="btn alt" href="https://search.google.com/local/reviews?placeid=ChIJOTw1Rvyn05URvhgHCTyyFNs" target="_blank" rel="noopener">Ver reseñas en Google</a>
+<a class="btn alt" href="https://search.google.com/local/writereview?placeid=ChIJOTw1Rvyn05URvhgHCTyyFNs" target="_blank" rel="noopener">Dejá tu reseña</a>
+</div>
+</div></section>
+</main>
+<p class="note">Propuesta de diseño de demostración. Menú, horarios y datos a confirmar con la rotisería.</p>
+</body>
+</html>
